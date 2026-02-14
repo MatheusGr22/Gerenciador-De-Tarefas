@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Board de Tarefas</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Ícones -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="board-container">
+
+    <h1>Board de tarefas</h1>
+
+    <form id="create-todo-form" class="task-form">
+      <input type="text" id="description" name="description" placeholder="Nome da tarefa" required>
+      <input type="text" id="label" name="label" placeholder="Etiqueta">
+      <button type="submit" id="save-task">+</button>
+    </form>
+
+    <ul id="todo-list" class="task-list"></ul>
+
+    <div class="footer">
+      <span id="tasks-progress"></span>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
